@@ -101,81 +101,11 @@
       "policy_version": "STAGE4567_SAFETY_AND_RELATIVE_PER_BAND_V1",
       "candidate_rank": 2,
       "source_rank": 2,
-      "code": "227950",
-      "name": "엔투텍",
-      "market": "KOSDAQ",
-      "sector": "특수 목적용 기계 제조업",
-      "composite_score": 93.468799,
-      "financial_snapshot_date": "2026-12-10",
-      "price_cutoff_date": "2026-12-09",
-      "metrics": {
-        "M01": {
-          "id": "M01",
-          "raw": 66.273855,
-          "percentile": 89.722548,
-          "basis": "2026HY_3M_CFS",
-          "as_of_date": "2026-12-10"
-        },
-        "M02": {
-          "id": "M02",
-          "raw": 65.751906,
-          "percentile": 99.543379,
-          "basis": "2026HY_3M_CFS",
-          "as_of_date": "2026-12-10"
-        },
-        "M03": {
-          "id": "M03",
-          "raw": 1.97,
-          "percentile": 97.185723,
-          "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
-          "as_of_date": "2026-12-09"
-        },
-        "M04": {
-          "id": "M04",
-          "raw": 13.804437,
-          "percentile": 87.423547,
-          "basis": "2026-06-09->2026-12-09_NAVER_LEGACY_ADJUSTED_CLOSE_CA0",
-          "as_of_date": "2026-12-09"
-        }
-      },
-      "financial_safety": {
-        "status": "PASS",
-        "reason": "PASS",
-        "basis": "2026_3Q_BS_20261209032742.zip:CFS:2026-09-30:KRW",
-        "debt_to_equity_pct": 24.320646,
-        "current_ratio_pct": 136.929087,
-        "identity_gap_pct": 0.0
-      },
-      "valuation": {
-        "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
-        "band": "LOW_RELATIVE_PER",
-        "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 97.185723,
-        "changes_rank": false
-      },
-      "selection_flags": [
-        "FOUR_METRICS_COMPLETE",
-        "POSITIVE_TRAILING_PER",
-        "FINANCIAL_SAFETY_PASS",
-        "VALUATION_BAND_CLASSIFIED",
-        "EXISTING_COMPOSITE_RANK_REUSED",
-        "POSITIVE_REVENUE_GROWTH",
-        "POSITIVE_OPERATING_MARGIN",
-        "POSITIVE_6M_MOMENTUM"
-      ],
-      "research_status": "FINAL_RESEARCH_CANDIDATE",
-      "selection_reason_ko": "4지표 검증 · 재무안정성 PASS · 시장 내 낮은 PER 구간 · 기존 종합순위 2위 기준 조사 후보"
-    },
-    {
-      "schema_version": "KR4_FINAL_CANDIDATE_V2",
-      "policy_version": "STAGE4567_SAFETY_AND_RELATIVE_PER_BAND_V1",
-      "candidate_rank": 3,
-      "source_rank": 3,
       "code": "032580",
       "name": "피델릭스",
       "market": "KOSDAQ",
       "sector": "반도체 제조업",
-      "composite_score": 92.517581,
+      "composite_score": 94.104521,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -195,8 +125,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 4.67,
-          "percentile": 84.646557,
+          "raw": 3.57,
+          "percentile": 90.994315,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -220,7 +150,77 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 84.646557,
+        "m03_percentile": 90.994315,
+        "changes_rank": false
+      },
+      "selection_flags": [
+        "FOUR_METRICS_COMPLETE",
+        "POSITIVE_TRAILING_PER",
+        "FINANCIAL_SAFETY_PASS",
+        "VALUATION_BAND_CLASSIFIED",
+        "EXISTING_COMPOSITE_RANK_REUSED",
+        "POSITIVE_REVENUE_GROWTH",
+        "POSITIVE_OPERATING_MARGIN",
+        "POSITIVE_6M_MOMENTUM"
+      ],
+      "research_status": "FINAL_RESEARCH_CANDIDATE",
+      "selection_reason_ko": "4지표 검증 · 재무안정성 PASS · 시장 내 낮은 PER 구간 · 기존 종합순위 2위 기준 조사 후보"
+    },
+    {
+      "schema_version": "KR4_FINAL_CANDIDATE_V2",
+      "policy_version": "STAGE4567_SAFETY_AND_RELATIVE_PER_BAND_V1",
+      "candidate_rank": 3,
+      "source_rank": 3,
+      "code": "227950",
+      "name": "엔투텍",
+      "market": "KOSDAQ",
+      "sector": "특수 목적용 기계 제조업",
+      "composite_score": 93.445347,
+      "financial_snapshot_date": "2026-12-10",
+      "price_cutoff_date": "2026-12-09",
+      "metrics": {
+        "M01": {
+          "id": "M01",
+          "raw": 66.273855,
+          "percentile": 89.722548,
+          "basis": "2026HY_3M_CFS",
+          "as_of_date": "2026-12-10"
+        },
+        "M02": {
+          "id": "M02",
+          "raw": 65.751906,
+          "percentile": 99.543379,
+          "basis": "2026HY_3M_CFS",
+          "as_of_date": "2026-12-10"
+        },
+        "M03": {
+          "id": "M03",
+          "raw": 2.0,
+          "percentile": 97.091914,
+          "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
+          "as_of_date": "2026-12-09"
+        },
+        "M04": {
+          "id": "M04",
+          "raw": 13.804437,
+          "percentile": 87.423547,
+          "basis": "2026-06-09->2026-12-09_NAVER_LEGACY_ADJUSTED_CLOSE_CA0",
+          "as_of_date": "2026-12-09"
+        }
+      },
+      "financial_safety": {
+        "status": "PASS",
+        "reason": "PASS",
+        "basis": "2026_3Q_BS_20261209032742.zip:CFS:2026-09-30:KRW",
+        "debt_to_equity_pct": 24.320646,
+        "current_ratio_pct": 136.929087,
+        "identity_gap_pct": 0.0
+      },
+      "valuation": {
+        "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
+        "band": "LOW_RELATIVE_PER",
+        "band_ko": "시장 내 낮은 PER 구간",
+        "m03_percentile": 97.091914,
         "changes_rank": false
       },
       "selection_flags": [
@@ -245,7 +245,7 @@
       "name": "씨유메디칼",
       "market": "KOSDAQ",
       "sector": "의료용 기기 제조업",
-      "composite_score": 90.784689,
+      "composite_score": 90.675244,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -265,8 +265,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 3.01,
-          "percentile": 93.558433,
+          "raw": 3.14,
+          "percentile": 93.120657,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -290,7 +290,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 93.558433,
+        "m03_percentile": 93.120657,
         "changes_rank": false
       },
       "selection_flags": [
@@ -315,7 +315,7 @@
       "name": "포인트모바일",
       "market": "KOSDAQ",
       "sector": "컴퓨터 및 주변장치 제조업",
-      "composite_score": 89.936577,
+      "composite_score": 90.014752,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -335,8 +335,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 3.56,
-          "percentile": 91.244473,
+          "raw": 3.43,
+          "percentile": 91.55717,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -360,7 +360,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 91.244473,
+        "m03_percentile": 91.55717,
         "changes_rank": false
       },
       "selection_flags": [
@@ -385,7 +385,7 @@
       "name": "티케이케미칼",
       "market": "KOSDAQ",
       "sector": "화학섬유 제조업",
-      "composite_score": 88.782156,
+      "composite_score": 88.797792,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -405,8 +405,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 1.21,
-          "percentile": 98.624131,
+          "raw": 1.19,
+          "percentile": 98.686671,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -430,7 +430,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 98.624131,
+        "m03_percentile": 98.686671,
         "changes_rank": false
       },
       "selection_flags": [
@@ -455,7 +455,7 @@
       "name": "까뮤이앤씨",
       "market": "KOSPI",
       "sector": "건물 건설업",
-      "composite_score": 88.534595,
+      "composite_score": 88.487691,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -475,8 +475,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 3.09,
-          "percentile": 93.370815,
+          "raw": 3.12,
+          "percentile": 93.183196,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -500,7 +500,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 93.370815,
+        "m03_percentile": 93.183196,
         "changes_rank": false
       },
       "selection_flags": [
@@ -525,7 +525,7 @@
       "name": "미원화학",
       "market": "KOSPI",
       "sector": "기타 화학제품 제조업",
-      "composite_score": 87.085938,
+      "composite_score": 87.093755,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -545,8 +545,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 5.62,
-          "percentile": 78.548958,
+          "raw": 5.61,
+          "percentile": 78.580227,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -570,7 +570,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "BELOW_MEDIAN_PER",
         "band_ko": "시장 중앙값보다 낮은 PER 구간",
-        "m03_percentile": 78.548958,
+        "m03_percentile": 78.580227,
         "changes_rank": false
       },
       "selection_flags": [
@@ -595,7 +595,7 @@
       "name": "포스뱅크",
       "market": "KOSDAQ",
       "sector": "일반 목적용 기계 제조업",
-      "composite_score": 85.405541,
+      "composite_score": 85.460263,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -615,8 +615,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 4.88,
-          "percentile": 83.0518,
+          "raw": 4.85,
+          "percentile": 83.270689,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -640,7 +640,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "LOW_RELATIVE_PER",
         "band_ko": "시장 내 낮은 PER 구간",
-        "m03_percentile": 83.0518,
+        "m03_percentile": 83.270689,
         "changes_rank": false
       },
       "selection_flags": [
@@ -665,7 +665,7 @@
       "name": "이엘씨",
       "market": "KOSDAQ",
       "sector": "측정, 시험, 항해, 제어 및 기타 정밀기기 제조업; 광학기기 제외",
-      "composite_score": 85.162039,
+      "composite_score": 85.240213,
       "financial_snapshot_date": "2026-12-10",
       "price_cutoff_date": "2026-12-09",
       "metrics": {
@@ -685,8 +685,8 @@
         },
         "M03": {
           "id": "M03",
-          "raw": 8.63,
-          "percentile": 60.224889,
+          "raw": 8.58,
+          "percentile": 60.537587,
           "basis": "2026-12-09_NAVER_REPORTED_TRAILING_PER",
           "as_of_date": "2026-12-09"
         },
@@ -710,7 +710,7 @@
         "method": "MARKET_RELATIVE_TRAILING_PER_PERCENTILE",
         "band": "BELOW_MEDIAN_PER",
         "band_ko": "시장 중앙값보다 낮은 PER 구간",
-        "m03_percentile": 60.224889,
+        "m03_percentile": 60.537587,
         "changes_rank": false
       },
       "selection_flags": [
