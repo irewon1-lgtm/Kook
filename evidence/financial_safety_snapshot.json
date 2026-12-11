@@ -4,8 +4,8 @@
   "snapshot_date_kst": "2026-12-11",
   "source": "FSS OpenDART bulk balance sheets + OPENDART_AUTHENTICATED_API",
   "source_file": "2025_4Q_BS_20261209030322.zip|2026_1Q_BS_20261204030332.zip|2026_2Q_BS_20261210032729.zip|2026_3Q_BS_20261211030311.zip",
-  "collected_at_utc": "2026-12-11T06:54:46.951933+00:00",
-  "quant_records_sha256": "9857a45c16b5252340935f874b46d1796a9e2642e7e60cada3faaa789f6725f5",
+  "collected_at_utc": "2026-12-11T09:17:57.994879+00:00",
+  "quant_records_sha256": "8318a3fcc3986950b74a70f723b1e0574d1de2ce0e87772904c2154076223d52",
   "thresholds": {
     "debt_to_equity_max_pct": 400.0,
     "current_ratio_min_pct": 70.0,
@@ -3536,7 +3536,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ea6505f97a54a348873ee22d58c1de8a948c6befcae8cca50faf6174fc3d4f4f.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ea6505f97a54a348873ee22d58c1de8a948c6befcae8cca50faf6174fc3d4f4f.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:44.513141+00:00",
+        "reconciled_at_utc": "2026-12-11T09:16:55.757195+00:00",
         "mismatches": {}
       }
     },
@@ -11931,7 +11931,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7041d5aebd6db5ee727e231ed672b164b00d72d0ddda96b9e3f302275aff09e2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7041d5aebd6db5ee727e231ed672b164b00d72d0ddda96b9e3f302275aff09e2.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:45.375708+00:00",
+        "reconciled_at_utc": "2026-12-11T09:16:56.779570+00:00",
         "mismatches": {}
       }
     },
@@ -16840,7 +16840,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eea66652e34a0cd43c71ff2a28cad962b73b8d731546ff90f6171d250cfa88ee.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eea66652e34a0cd43c71ff2a28cad962b73b8d731546ff90f6171d250cfa88ee.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:46.367395+00:00",
+        "reconciled_at_utc": "2026-12-11T09:16:57.748444+00:00",
         "mismatches": {}
       }
     },
@@ -18517,7 +18517,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5730d8cc61da90ae0d7bf5940011927bfe7215882229a3e655d33f9ead3be06e.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5730d8cc61da90ae0d7bf5940011927bfe7215882229a3e655d33f9ead3be06e.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:47.370741+00:00",
+        "reconciled_at_utc": "2026-12-11T09:16:58.751184+00:00",
         "mismatches": {}
       }
     },
@@ -20119,7 +20119,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/4c85fa789b199969bb8813c6e30d0d3030c732d9c4c0e8408a41d88dd8c07dd2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/4c85fa789b199969bb8813c6e30d0d3030c732d9c4c0e8408a41d88dd8c07dd2.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:48.220750+00:00",
+        "reconciled_at_utc": "2026-12-11T09:16:59.624175+00:00",
         "mismatches": {}
       }
     },
@@ -21993,7 +21993,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d62fa56c40334512627d4f1513238c5d8fda76194c0b26432c10122047c955e2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d62fa56c40334512627d4f1513238c5d8fda76194c0b26432c10122047c955e2.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:49.369194+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:00.631861+00:00",
         "mismatches": {}
       }
     },
@@ -28208,7 +28208,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c3da6552c5b87a6222d59e7b8dffba10d87e56b5004409f1fdc33ff6ab287fbc.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c3da6552c5b87a6222d59e7b8dffba10d87e56b5004409f1fdc33ff6ab287fbc.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:51.225481+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:02.632602+00:00",
         "mismatches": {}
       }
     },
@@ -34891,7 +34891,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/24e7b85eaf4c0bb96dd214ad0a035d1e60fcbb6ecef83272a59043e239898fd8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/24e7b85eaf4c0bb96dd214ad0a035d1e60fcbb6ecef83272a59043e239898fd8.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:52.227517+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:03.630833+00:00",
         "mismatches": {}
       }
     },
@@ -35293,7 +35293,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/27144dfd6919c128ca17ba713d367846f6c43be476e7b8ca63341b69bebe3676.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/27144dfd6919c128ca17ba713d367846f6c43be476e7b8ca63341b69bebe3676.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:53.370958+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:04.757973+00:00",
         "mismatches": {}
       }
     },
@@ -37195,7 +37195,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/12e290763e1aa9316f0fd704d1259f316bc1b50b285417be945fe2c237633970.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/12e290763e1aa9316f0fd704d1259f316bc1b50b285417be945fe2c237633970.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:54.372995+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:05.760227+00:00",
         "mismatches": {}
       }
     },
@@ -50715,7 +50715,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/59b61d6ff8d6bb743a315c163914297aeb5a6dbe636682e5e5bdbfae897d19b9.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/59b61d6ff8d6bb743a315c163914297aeb5a6dbe636682e5e5bdbfae897d19b9.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:55.232298+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:06.635122+00:00",
         "mismatches": {}
       }
     },
@@ -52664,7 +52664,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b380d03d5337d87d5ac260a039eb4e014759649f4d7cd08dc374aaa6a5ebc203.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b380d03d5337d87d5ac260a039eb4e014759649f4d7cd08dc374aaa6a5ebc203.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:56.370785+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:07.788627+00:00",
         "mismatches": {}
       }
     },
@@ -54524,7 +54524,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e27cff8890dc1a4ad4f8444be7ca2b9c366f68a1511be5782830f17fb80a7b0d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e27cff8890dc1a4ad4f8444be7ca2b9c366f68a1511be5782830f17fb80a7b0d.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:57.238151+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:08.630566+00:00",
         "mismatches": {}
       }
     },
@@ -59698,7 +59698,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a82f1b947fdcff28347fd72c4c595365cfa031a087e27117e83a582283a6f21a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a82f1b947fdcff28347fd72c4c595365cfa031a087e27117e83a582283a6f21a.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:58.511088+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:09.625579+00:00",
         "mismatches": {}
       }
     },
@@ -60250,7 +60250,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/848bc54c223d9452693f81e75c4cdc65f4f4ca8f7ea0e033aa2913f13b8fe5a7.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/848bc54c223d9452693f81e75c4cdc65f4f4ca8f7ea0e033aa2913f13b8fe5a7.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:53:59.668659+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:10.758332+00:00",
         "mismatches": {}
       }
     },
@@ -65513,7 +65513,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e84ef6555f02ae8f2700a7f33321e7d69c87ff5467539214ccb71ec4391d7fdf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e84ef6555f02ae8f2700a7f33321e7d69c87ff5467539214ccb71ec4391d7fdf.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:00.528476+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:11.757466+00:00",
         "mismatches": {}
       }
     },
@@ -69140,7 +69140,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d92973a65e3fa2023a2a2d7245ba3a89005adfe602b6be2be320d6b91c9950ac.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d92973a65e3fa2023a2a2d7245ba3a89005adfe602b6be2be320d6b91c9950ac.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:01.383752+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:12.636210+00:00",
         "mismatches": {}
       }
     },
@@ -77567,7 +77567,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e69c1663fb7043cd4d4d36c9ad443f4febcb863adcd240a77103cc0a1366ff5d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e69c1663fb7043cd4d4d36c9ad443f4febcb863adcd240a77103cc0a1366ff5d.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:02.380843+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:13.626742+00:00",
         "mismatches": {}
       }
     },
@@ -81782,7 +81782,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d023320e9fdf8a2242ba0f26f9df4afc974869e22abfa2a977bebeac1ed95305.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d023320e9fdf8a2242ba0f26f9df4afc974869e22abfa2a977bebeac1ed95305.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:03.375884+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:14.635479+00:00",
         "mismatches": {}
       }
     },
@@ -82034,7 +82034,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78c66abc625a497cdb9c7064cd4099906ba2dd98d30f0a21a3f12845ee55b9c8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78c66abc625a497cdb9c7064cd4099906ba2dd98d30f0a21a3f12845ee55b9c8.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:04.379314+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:15.627980+00:00",
         "mismatches": {}
       }
     },
@@ -82811,7 +82811,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9df5220cef22026eff375c79ba726fe0880d421efcaa565cb87d14c65474f69a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9df5220cef22026eff375c79ba726fe0880d421efcaa565cb87d14c65474f69a.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:05.556381+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:16.754032+00:00",
         "mismatches": {}
       }
     },
@@ -84863,7 +84863,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6c200f1c83dfefc9fdfffdcb449593b596a68b548a3dceb51b43d2f9acc1e104.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6c200f1c83dfefc9fdfffdcb449593b596a68b548a3dceb51b43d2f9acc1e104.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:06.379099+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:17.634528+00:00",
         "mismatches": {}
       }
     },
@@ -86540,7 +86540,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7925a2e264c16561283fb814fdbc5100cf613da5148aed984f35566707d930cb.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7925a2e264c16561283fb814fdbc5100cf613da5148aed984f35566707d930cb.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:07.371052+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:18.626889+00:00",
         "mismatches": {}
       }
     },
@@ -86867,7 +86867,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2b368cfffec5e5d18e77e5713b37731559d02cdae699c71d0f27a6f3c9602018.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2b368cfffec5e5d18e77e5713b37731559d02cdae699c71d0f27a6f3c9602018.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:08.365952+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:19.626275+00:00",
         "mismatches": {}
       }
     },
@@ -90719,7 +90719,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/df43f49c576b93bad87fc9492094789707348ccc16499a31888b932e42bde3a3.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/df43f49c576b93bad87fc9492094789707348ccc16499a31888b932e42bde3a3.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:09.378713+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:20.643691+00:00",
         "mismatches": {}
       }
     },
@@ -92907,7 +92907,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/43316e31194dd2f6189a01e58ed83170c453d56646ae7cdba97d9b66e03ef814.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/43316e31194dd2f6189a01e58ed83170c453d56646ae7cdba97d9b66e03ef814.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:10.369104+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:21.634529+00:00",
         "mismatches": {}
       }
     },
@@ -103661,7 +103661,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3c9271c9a7fa3a910fb82490dadb0b38acce49d02fa2a42f8770ec82eb4b7f59.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3c9271c9a7fa3a910fb82490dadb0b38acce49d02fa2a42f8770ec82eb4b7f59.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:11.523173+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:22.770269+00:00",
         "mismatches": {}
       }
     },
@@ -107258,7 +107258,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f9b7fa479bc154138b9f36478e2e0605763ed1e9f3465c6d0af4ecd81ee3572.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f9b7fa479bc154138b9f36478e2e0605763ed1e9f3465c6d0af4ecd81ee3572.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:12.377775+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:23.652347+00:00",
         "mismatches": {}
       }
     },
@@ -110285,7 +110285,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78e6ccf30d34fcbe839e8bdc98df6c65bbf224e6c8eea80eac5b4b0d18f135b1.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78e6ccf30d34fcbe839e8bdc98df6c65bbf224e6c8eea80eac5b4b0d18f135b1.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:13.364166+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:24.626172+00:00",
         "mismatches": {}
       }
     },
@@ -112098,7 +112098,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a358324621dab0386db89525c20d3f3adb9d2952b01470a462a53695e15dd841.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a358324621dab0386db89525c20d3f3adb9d2952b01470a462a53695e15dd841.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:14.365260+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:25.623538+00:00",
         "mismatches": {}
       }
     },
@@ -115786,7 +115786,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/26c2465c556e3a441f844b5e4177dfe083df9e99c75c9ec7dbbc2e7aaf84440c.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/26c2465c556e3a441f844b5e4177dfe083df9e99c75c9ec7dbbc2e7aaf84440c.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:15.364190+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:26.625625+00:00",
         "mismatches": {}
       }
     },
@@ -117163,7 +117163,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2e20f20bb10e1d724e68d3bcaec354507621c7d8e4ac8094502edf4d03663952.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2e20f20bb10e1d724e68d3bcaec354507621c7d8e4ac8094502edf4d03663952.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:16.524148+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:27.766208+00:00",
         "mismatches": {}
       }
     },
@@ -128915,7 +128915,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/844d09b3db422a4b7180d1c1658b97e4ade229f2e19320b3acb2439b307cb760.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/844d09b3db422a4b7180d1c1658b97e4ade229f2e19320b3acb2439b307cb760.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:17.370581+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:28.635128+00:00",
         "mismatches": {}
       }
     },
@@ -130742,7 +130742,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/858151d306754ecdb798540f57baa5ff8e27c847af654b5b99fc98e2d3badf40.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/858151d306754ecdb798540f57baa5ff8e27c847af654b5b99fc98e2d3badf40.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:18.368162+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:29.647271+00:00",
         "mismatches": {}
       }
     },
@@ -132705,7 +132705,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ee5be998315640a6a4b3eafdab8f9429e12a5474164bec538597dc24f9137e3d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ee5be998315640a6a4b3eafdab8f9429e12a5474164bec538597dc24f9137e3d.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:19.224195+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:30.624598+00:00",
         "mismatches": {}
       }
     },
@@ -133032,7 +133032,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c707f6cddabb6e53270399b3d8403fa855163c0f9d237d6567f9d1620b149866.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c707f6cddabb6e53270399b3d8403fa855163c0f9d237d6567f9d1620b149866.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:20.380375+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:31.753843+00:00",
         "mismatches": {}
       }
     },
@@ -133359,7 +133359,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6b2a591a686f0e33d20d666fa5ece364e79ddcca93f15101ec478b748cd8fbf9.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6b2a591a686f0e33d20d666fa5ece364e79ddcca93f15101ec478b748cd8fbf9.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:21.389489+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:32.755401+00:00",
         "mismatches": {}
       }
     },
@@ -135172,7 +135172,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/350f004afd72d5ae01c6a38b53aebfece9216dfe5eb9e8aff314141d54e84bcf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/350f004afd72d5ae01c6a38b53aebfece9216dfe5eb9e8aff314141d54e84bcf.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:22.366042+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:33.635297+00:00",
         "mismatches": {}
       }
     },
@@ -135799,7 +135799,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2329d98f718685173ddabdc03601bde553ec6992d9a3ea12b61229a9e2f94c0d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2329d98f718685173ddabdc03601bde553ec6992d9a3ea12b61229a9e2f94c0d.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:23.252317+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:34.629972+00:00",
         "mismatches": {}
       }
     },
@@ -136726,7 +136726,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a71c17124001d93036d7a14f71996b095d2d2018ecccc63385243c8dc077179f.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a71c17124001d93036d7a14f71996b095d2d2018ecccc63385243c8dc077179f.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:24.228741+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:35.625866+00:00",
         "mismatches": {}
       }
     },
@@ -137428,7 +137428,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9fe96d8db440a60fc0b10e2953000f139d83ac0bd4a984cbc2fedd9b8c190f25.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9fe96d8db440a60fc0b10e2953000f139d83ac0bd4a984cbc2fedd9b8c190f25.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:25.396037+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:36.625905+00:00",
         "mismatches": {}
       }
     },
@@ -138882,7 +138882,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/48887e8e0f682dd38c489190245dddc48511799138cc03f1dc10c9aa795e9ea0.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/48887e8e0f682dd38c489190245dddc48511799138cc03f1dc10c9aa795e9ea0.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:26.233090+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:37.625585+00:00",
         "mismatches": {}
       }
     },
@@ -139438,7 +139438,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/802fd824860d783e472520302fe91b5708878e67bdb1a46a4536601de9982aae.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/802fd824860d783e472520302fe91b5708878e67bdb1a46a4536601de9982aae.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:27.657065+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:38.631886+00:00",
         "mismatches": {}
       }
     },
@@ -149864,7 +149864,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/45d89a0990376fa554e6e03efa3b747bfac28d3737837cc91b6e2399467fa239.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/45d89a0990376fa554e6e03efa3b747bfac28d3737837cc91b6e2399467fa239.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:28.218517+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:39.638995+00:00",
         "mismatches": {}
       }
     },
@@ -151316,7 +151316,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/81639c9bdaecdcc9919baf6eb1c249aca4c614afca41298a2b9900925ec7badf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/81639c9bdaecdcc9919baf6eb1c249aca4c614afca41298a2b9900925ec7badf.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:29.225103+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:40.625604+00:00",
         "mismatches": {}
       }
     },
@@ -152543,7 +152543,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e2ce3ebab5420c2cb4f6235026cd968dc28d717677032ee5a834ecde32ab2112.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e2ce3ebab5420c2cb4f6235026cd968dc28d717677032ee5a834ecde32ab2112.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:30.232293+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:41.631890+00:00",
         "mismatches": {}
       }
     },
@@ -165735,7 +165735,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/859f794738b61325819802078f1be091b4ae1f27da7173a571ea527ce90663e6.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/859f794738b61325819802078f1be091b4ae1f27da7173a571ea527ce90663e6.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:31.245653+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:42.627693+00:00",
         "mismatches": {}
       }
     },
@@ -166948,7 +166948,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/10526b99cf570b7544fdeebfee48e6e80379b2a333a1169cc73b0ba1bcd0b045.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/10526b99cf570b7544fdeebfee48e6e80379b2a333a1169cc73b0ba1bcd0b045.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:32.227232+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:43.625662+00:00",
         "mismatches": {}
       }
     },
@@ -167725,7 +167725,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/76a0a93c3b29b2617371646f5a59cd36080581f93560792279b362185b863563.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/76a0a93c3b29b2617371646f5a59cd36080581f93560792279b362185b863563.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:33.378052+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:44.633669+00:00",
         "mismatches": {}
       }
     },
@@ -167977,7 +167977,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/783f8046c1910e2cf320e72c7d9ea081f1817d133df51d265e7975739e4b100b.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/783f8046c1910e2cf320e72c7d9ea081f1817d133df51d265e7975739e4b100b.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:34.373664+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:45.636804+00:00",
         "mismatches": {}
       }
     },
@@ -174544,7 +174544,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eb9121ad04b17fa619d33c41cec27e98f73981a9d8b7f019316ed074c15fed4e.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eb9121ad04b17fa619d33c41cec27e98f73981a9d8b7f019316ed074c15fed4e.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:35.391908+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:46.638947+00:00",
         "mismatches": {}
       }
     },
@@ -176228,7 +176228,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7f7d881fd3b80ffb6df41e46700ab6102e6515e8347e676cbd5118bd02ce2ddb.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7f7d881fd3b80ffb6df41e46700ab6102e6515e8347e676cbd5118bd02ce2ddb.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:36.373984+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:47.637294+00:00",
         "mismatches": {}
       }
     },
@@ -182265,7 +182265,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/acb46eb37274f98766090e0c02761a17a699775eb076fd018a09cf8e9d11a8ff.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/acb46eb37274f98766090e0c02761a17a699775eb076fd018a09cf8e9d11a8ff.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:37.266256+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:48.632732+00:00",
         "mismatches": {}
       }
     },
@@ -182742,7 +182742,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/31673a92209cb048c403fb07ed4887306ad628c1bf89eaf8f5b854e5f238e32a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/31673a92209cb048c403fb07ed4887306ad628c1bf89eaf8f5b854e5f238e32a.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:38.381794+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:49.630018+00:00",
         "mismatches": {}
       }
     },
@@ -184815,7 +184815,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b739e7a14bb38a15d7b7e09d279427d19f005b63db17193ff3ce4763537603f8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b739e7a14bb38a15d7b7e09d279427d19f005b63db17193ff3ce4763537603f8.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:39.376552+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:50.637145+00:00",
         "mismatches": {}
       }
     },
@@ -187594,7 +187594,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ab0ffd665e9f6ad18c2ec45e726b5ece5abf499a94ec0eac402411cb89186b05.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ab0ffd665e9f6ad18c2ec45e726b5ece5abf499a94ec0eac402411cb89186b05.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:40.382395+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:51.630109+00:00",
         "mismatches": {}
       }
     },
@@ -192646,7 +192646,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/590a8a7ad2ae271fc35e1ade0877efdb92b16f26f4cf15d8368568a9844a0398.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/590a8a7ad2ae271fc35e1ade0877efdb92b16f26f4cf15d8368568a9844a0398.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:41.406398+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:52.632209+00:00",
         "mismatches": {}
       }
     },
@@ -192823,7 +192823,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/61b3e89f117c6f13efef609d6f3fe1616d0d61ca8804ab402fcadbbec9b85026.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/61b3e89f117c6f13efef609d6f3fe1616d0d61ca8804ab402fcadbbec9b85026.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:42.225959+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:53.633807+00:00",
         "mismatches": {}
       }
     },
@@ -198333,7 +198333,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/13d96f7ae34d83f87bc7cca21a94ff1b4bf5ef869c382504ef7dba1f7cf428b5.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/13d96f7ae34d83f87bc7cca21a94ff1b4bf5ef869c382504ef7dba1f7cf428b5.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:43.220773+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:54.625708+00:00",
         "mismatches": {}
       }
     },
@@ -201721,7 +201721,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f50b8d06d245a07c360813d51e12ccf82e4e3ccfa36fe625ef14166722615b7.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f50b8d06d245a07c360813d51e12ccf82e4e3ccfa36fe625ef14166722615b7.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:44.227051+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:55.631912+00:00",
         "mismatches": {}
       }
     },
@@ -203098,7 +203098,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a322d00db138b83eeb1d1f21f5a3bf5f26af0eab0702b50384bb13141f2b0384.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a322d00db138b83eeb1d1f21f5a3bf5f26af0eab0702b50384bb13141f2b0384.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:45.243639+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:56.663622+00:00",
         "mismatches": {}
       }
     },
@@ -204025,7 +204025,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/050b3d890128c22172f2cdb11fa616637f124a19b85f68375838edb24560452b.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/050b3d890128c22172f2cdb11fa616637f124a19b85f68375838edb24560452b.metadata.json",
-        "reconciled_at_utc": "2026-12-11T06:54:46.677706+00:00",
+        "reconciled_at_utc": "2026-12-11T09:17:57.638371+00:00",
         "mismatches": {}
       }
     },
