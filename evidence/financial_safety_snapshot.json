@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
   "policy_version": "STAGE4_BS_SAFETY_V1",
-  "snapshot_date_kst": "2026-12-17",
+  "snapshot_date_kst": "2026-12-18",
   "source": "FSS OpenDART bulk balance sheets + OPENDART_AUTHENTICATED_API",
-  "source_file": "2025_4Q_BS_20261216071751.zip|2026_1Q_BS_20261216074349.zip|2026_2Q_BS_20261216081047.zip|2026_3Q_BS_20261217030311.zip",
-  "collected_at_utc": "2026-12-17T14:01:19.253160+00:00",
-  "quant_records_sha256": "0ab2d962dadc5eee65c1e378f6105468252d66c1026ef4d024fe53ebb0b3f21a",
+  "source_file": "2025_4Q_BS_20261218034945.zip|2026_1Q_BS_20261216074349.zip|2026_2Q_BS_20261216081047.zip|2026_3Q_BS_20261217030311.zip",
+  "collected_at_utc": "2026-12-18T08:56:20.565919+00:00",
+  "quant_records_sha256": "7838011720f6b3a9cc3d4092eeab201c8bd19c749da42de2f1b82af1be1ec6a4",
   "thresholds": {
     "debt_to_equity_max_pct": 400.0,
     "current_ratio_min_pct": 70.0,
@@ -3536,7 +3536,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ea6505f97a54a348873ee22d58c1de8a948c6befcae8cca50faf6174fc3d4f4f.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ea6505f97a54a348873ee22d58c1de8a948c6befcae8cca50faf6174fc3d4f4f.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:12.752765+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:13.592653+00:00",
         "mismatches": {}
       }
     },
@@ -11931,7 +11931,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7041d5aebd6db5ee727e231ed672b164b00d72d0ddda96b9e3f302275aff09e2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7041d5aebd6db5ee727e231ed672b164b00d72d0ddda96b9e3f302275aff09e2.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:13.756133+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:14.438917+00:00",
         "mismatches": {}
       }
     },
@@ -12092,7 +12092,7 @@
       "status": "NOT_APPLICABLE",
       "reason": "FINANCIAL_SECTOR_NOT_COMPARABLE",
       "scope": "CFS",
-      "basis": "2025_4Q_BS_20261216071751.zip:CFS:2025-11-30:KRW",
+      "basis": "2025_4Q_BS_20261218034945.zip:CFS:2025-11-30:KRW",
       "assets": null,
       "liabilities": null,
       "equity": null,
@@ -12105,9 +12105,9 @@
       "unit": "KRW",
       "report_period": "2025-11-30",
       "report_kind": "사업보고서",
-      "source_file": "2025_4Q_BS_20261216071751.zip",
-      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt",
-      "source_zip_sha256": "e4f302fc82c885c46a09f01b1941d86705a7ed854ade5ac2b6c25cbc6c427afa",
+      "source_file": "2025_4Q_BS_20261218034945.zip",
+      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt",
+      "source_zip_sha256": "7311e6a0d60adbe4df5beac7f01c993b46d14f26edf4c37e5d342aef49f8eaaf",
       "validation_issues": [
         "MIXED_PERIOD",
         "CONFLICTING_ACCOUNT_ASSETS",
@@ -12122,35 +12122,35 @@
           "account_name": "자산총계",
           "column": "당기",
           "raw": "717,538,263,941",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "liabilities": {
           "account_code": "ifrs-full_Liabilities",
           "account_name": "부채총계",
           "column": "당기",
           "raw": "568,624,428,883",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "equity": {
           "account_code": "ifrs-full_Equity",
           "account_name": "자본총계",
           "column": "당기",
           "raw": "148,913,835,058",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "current_assets": {
           "account_code": "ifrs-full_CurrentAssets",
           "account_name": "유동자산",
           "column": "당기",
           "raw": "21,001,908,921",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "current_liabilities": {
           "account_code": "ifrs-full_CurrentLiabilities",
           "account_name": "유동부채",
           "column": "당기",
           "raw": "146,419,957,323",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         }
       },
       "facts_verified": false,
@@ -16840,7 +16840,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eea66652e34a0cd43c71ff2a28cad962b73b8d731546ff90f6171d250cfa88ee.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eea66652e34a0cd43c71ff2a28cad962b73b8d731546ff90f6171d250cfa88ee.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:14.740605+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:15.663298+00:00",
         "mismatches": {}
       }
     },
@@ -18517,7 +18517,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5730d8cc61da90ae0d7bf5940011927bfe7215882229a3e655d33f9ead3be06e.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5730d8cc61da90ae0d7bf5940011927bfe7215882229a3e655d33f9ead3be06e.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:15.751014+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:16.435171+00:00",
         "mismatches": {}
       }
     },
@@ -20119,7 +20119,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/4c85fa789b199969bb8813c6e30d0d3030c732d9c4c0e8408a41d88dd8c07dd2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/4c85fa789b199969bb8813c6e30d0d3030c732d9c4c0e8408a41d88dd8c07dd2.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:16.761525+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:17.307640+00:00",
         "mismatches": {}
       }
     },
@@ -21993,7 +21993,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d62fa56c40334512627d4f1513238c5d8fda76194c0b26432c10122047c955e2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d62fa56c40334512627d4f1513238c5d8fda76194c0b26432c10122047c955e2.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:17.587597+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:18.292338+00:00",
         "mismatches": {}
       }
     },
@@ -28208,7 +28208,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c3da6552c5b87a6222d59e7b8dffba10d87e56b5004409f1fdc33ff6ab287fbc.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c3da6552c5b87a6222d59e7b8dffba10d87e56b5004409f1fdc33ff6ab287fbc.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:19.741826+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:20.287780+00:00",
         "mismatches": {}
       }
     },
@@ -34891,7 +34891,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/24e7b85eaf4c0bb96dd214ad0a035d1e60fcbb6ecef83272a59043e239898fd8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/24e7b85eaf4c0bb96dd214ad0a035d1e60fcbb6ecef83272a59043e239898fd8.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:20.747183+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:21.321763+00:00",
         "mismatches": {}
       }
     },
@@ -35293,7 +35293,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/27144dfd6919c128ca17ba713d367846f6c43be476e7b8ca63341b69bebe3676.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/27144dfd6919c128ca17ba713d367846f6c43be476e7b8ca63341b69bebe3676.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:22.472964+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:22.435160+00:00",
         "mismatches": {}
       }
     },
@@ -37195,7 +37195,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/12e290763e1aa9316f0fd704d1259f316bc1b50b285417be945fe2c237633970.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/12e290763e1aa9316f0fd704d1259f316bc1b50b285417be945fe2c237633970.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:22.728157+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:23.438598+00:00",
         "mismatches": {}
       }
     },
@@ -50715,7 +50715,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/59b61d6ff8d6bb743a315c163914297aeb5a6dbe636682e5e5bdbfae897d19b9.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/59b61d6ff8d6bb743a315c163914297aeb5a6dbe636682e5e5bdbfae897d19b9.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:23.667523+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:24.296543+00:00",
         "mismatches": {}
       }
     },
@@ -52664,7 +52664,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b380d03d5337d87d5ac260a039eb4e014759649f4d7cd08dc374aaa6a5ebc203.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b380d03d5337d87d5ac260a039eb4e014759649f4d7cd08dc374aaa6a5ebc203.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:24.859080+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:25.436494+00:00",
         "mismatches": {}
       }
     },
@@ -53474,7 +53474,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/255ed6a74e3942afdd793eaa936f9c50eb5dc26f9716db81ecff99e623292670.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/255ed6a74e3942afdd793eaa936f9c50eb5dc26f9716db81ecff99e623292670.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:25.913254+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:26.285318+00:00",
         "mismatches": {}
       }
     },
@@ -54626,7 +54626,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e27cff8890dc1a4ad4f8444be7ca2b9c366f68a1511be5782830f17fb80a7b0d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e27cff8890dc1a4ad4f8444be7ca2b9c366f68a1511be5782830f17fb80a7b0d.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:26.908879+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:27.300738+00:00",
         "mismatches": {}
       }
     },
@@ -59800,7 +59800,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a82f1b947fdcff28347fd72c4c595365cfa031a087e27117e83a582283a6f21a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a82f1b947fdcff28347fd72c4c595365cfa031a087e27117e83a582283a6f21a.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:27.880552+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:28.287447+00:00",
         "mismatches": {}
       }
     },
@@ -60352,7 +60352,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/848bc54c223d9452693f81e75c4cdc65f4f4ca8f7ea0e033aa2913f13b8fe5a7.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/848bc54c223d9452693f81e75c4cdc65f4f4ca8f7ea0e033aa2913f13b8fe5a7.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:28.962904+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:29.437334+00:00",
         "mismatches": {}
       }
     },
@@ -62479,7 +62479,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5a7c0495c5fc85fbce607328d900119a8201c46a1983f4dbbb8cc230e267a073.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5a7c0495c5fc85fbce607328d900119a8201c46a1983f4dbbb8cc230e267a073.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:29.871298+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:30.430105+00:00",
         "mismatches": {}
       }
     },
@@ -65717,7 +65717,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e84ef6555f02ae8f2700a7f33321e7d69c87ff5467539214ccb71ec4391d7fdf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e84ef6555f02ae8f2700a7f33321e7d69c87ff5467539214ccb71ec4391d7fdf.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:30.962145+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:31.451817+00:00",
         "mismatches": {}
       }
     },
@@ -69344,7 +69344,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d92973a65e3fa2023a2a2d7245ba3a89005adfe602b6be2be320d6b91c9950ac.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d92973a65e3fa2023a2a2d7245ba3a89005adfe602b6be2be320d6b91c9950ac.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:31.741922+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:32.288502+00:00",
         "mismatches": {}
       }
     },
@@ -77771,7 +77771,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e69c1663fb7043cd4d4d36c9ad443f4febcb863adcd240a77103cc0a1366ff5d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e69c1663fb7043cd4d4d36c9ad443f4febcb863adcd240a77103cc0a1366ff5d.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:32.867950+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:33.296326+00:00",
         "mismatches": {}
       }
     },
@@ -81986,7 +81986,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d023320e9fdf8a2242ba0f26f9df4afc974869e22abfa2a977bebeac1ed95305.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/d023320e9fdf8a2242ba0f26f9df4afc974869e22abfa2a977bebeac1ed95305.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:33.757970+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:34.288839+00:00",
         "mismatches": {}
       }
     },
@@ -82238,7 +82238,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78c66abc625a497cdb9c7064cd4099906ba2dd98d30f0a21a3f12845ee55b9c8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78c66abc625a497cdb9c7064cd4099906ba2dd98d30f0a21a3f12845ee55b9c8.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:34.898970+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:35.288973+00:00",
         "mismatches": {}
       }
     },
@@ -83015,7 +83015,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9df5220cef22026eff375c79ba726fe0880d421efcaa565cb87d14c65474f69a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9df5220cef22026eff375c79ba726fe0880d421efcaa565cb87d14c65474f69a.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:35.872626+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:36.437457+00:00",
         "mismatches": {}
       }
     },
@@ -85067,7 +85067,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6c200f1c83dfefc9fdfffdcb449593b596a68b548a3dceb51b43d2f9acc1e104.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6c200f1c83dfefc9fdfffdcb449593b596a68b548a3dceb51b43d2f9acc1e104.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:36.734195+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:37.296471+00:00",
         "mismatches": {}
       }
     },
@@ -86744,7 +86744,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7925a2e264c16561283fb814fdbc5100cf613da5148aed984f35566707d930cb.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7925a2e264c16561283fb814fdbc5100cf613da5148aed984f35566707d930cb.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:37.878267+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:38.290145+00:00",
         "mismatches": {}
       }
     },
@@ -87071,7 +87071,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2b368cfffec5e5d18e77e5713b37731559d02cdae699c71d0f27a6f3c9602018.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2b368cfffec5e5d18e77e5713b37731559d02cdae699c71d0f27a6f3c9602018.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:39.049794+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:39.285500+00:00",
         "mismatches": {}
       }
     },
@@ -90923,7 +90923,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/df43f49c576b93bad87fc9492094789707348ccc16499a31888b932e42bde3a3.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/df43f49c576b93bad87fc9492094789707348ccc16499a31888b932e42bde3a3.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:40.041489+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:40.293598+00:00",
         "mismatches": {}
       }
     },
@@ -93111,7 +93111,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/43316e31194dd2f6189a01e58ed83170c453d56646ae7cdba97d9b66e03ef814.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/43316e31194dd2f6189a01e58ed83170c453d56646ae7cdba97d9b66e03ef814.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:40.869727+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:41.284981+00:00",
         "mismatches": {}
       }
     },
@@ -103865,7 +103865,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3c9271c9a7fa3a910fb82490dadb0b38acce49d02fa2a42f8770ec82eb4b7f59.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3c9271c9a7fa3a910fb82490dadb0b38acce49d02fa2a42f8770ec82eb4b7f59.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:42.017083+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:42.448919+00:00",
         "mismatches": {}
       }
     },
@@ -107462,7 +107462,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f9b7fa479bc154138b9f36478e2e0605763ed1e9f3465c6d0af4ecd81ee3572.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f9b7fa479bc154138b9f36478e2e0605763ed1e9f3465c6d0af4ecd81ee3572.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:42.865473+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:43.438500+00:00",
         "mismatches": {}
       }
     },
@@ -110489,7 +110489,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78e6ccf30d34fcbe839e8bdc98df6c65bbf224e6c8eea80eac5b4b0d18f135b1.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/78e6ccf30d34fcbe839e8bdc98df6c65bbf224e6c8eea80eac5b4b0d18f135b1.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:43.877117+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:44.285840+00:00",
         "mismatches": {}
       }
     },
@@ -112302,7 +112302,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a358324621dab0386db89525c20d3f3adb9d2952b01470a462a53695e15dd841.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a358324621dab0386db89525c20d3f3adb9d2952b01470a462a53695e15dd841.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:44.897822+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:45.289612+00:00",
         "mismatches": {}
       }
     },
@@ -115990,7 +115990,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/26c2465c556e3a441f844b5e4177dfe083df9e99c75c9ec7dbbc2e7aaf84440c.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/26c2465c556e3a441f844b5e4177dfe083df9e99c75c9ec7dbbc2e7aaf84440c.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:46.028708+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:46.286682+00:00",
         "mismatches": {}
       }
     },
@@ -117367,7 +117367,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2e20f20bb10e1d724e68d3bcaec354507621c7d8e4ac8094502edf4d03663952.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2e20f20bb10e1d724e68d3bcaec354507621c7d8e4ac8094502edf4d03663952.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:46.877662+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:47.432957+00:00",
         "mismatches": {}
       }
     },
@@ -129119,7 +129119,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/844d09b3db422a4b7180d1c1658b97e4ade229f2e19320b3acb2439b307cb760.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/844d09b3db422a4b7180d1c1658b97e4ade229f2e19320b3acb2439b307cb760.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:47.801202+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:48.288336+00:00",
         "mismatches": {}
       }
     },
@@ -130946,7 +130946,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/858151d306754ecdb798540f57baa5ff8e27c847af654b5b99fc98e2d3badf40.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/858151d306754ecdb798540f57baa5ff8e27c847af654b5b99fc98e2d3badf40.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:48.852322+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:49.294634+00:00",
         "mismatches": {}
       }
     },
@@ -132909,7 +132909,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ee5be998315640a6a4b3eafdab8f9429e12a5474164bec538597dc24f9137e3d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ee5be998315640a6a4b3eafdab8f9429e12a5474164bec538597dc24f9137e3d.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:49.777873+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:50.285369+00:00",
         "mismatches": {}
       }
     },
@@ -133236,7 +133236,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c707f6cddabb6e53270399b3d8403fa855163c0f9d237d6567f9d1620b149866.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/c707f6cddabb6e53270399b3d8403fa855163c0f9d237d6567f9d1620b149866.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:50.893579+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:51.462988+00:00",
         "mismatches": {}
       }
     },
@@ -133563,7 +133563,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6b2a591a686f0e33d20d666fa5ece364e79ddcca93f15101ec478b748cd8fbf9.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/6b2a591a686f0e33d20d666fa5ece364e79ddcca93f15101ec478b748cd8fbf9.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:51.939618+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:52.436359+00:00",
         "mismatches": {}
       }
     },
@@ -135376,7 +135376,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/350f004afd72d5ae01c6a38b53aebfece9216dfe5eb9e8aff314141d54e84bcf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/350f004afd72d5ae01c6a38b53aebfece9216dfe5eb9e8aff314141d54e84bcf.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:52.865162+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:53.288900+00:00",
         "mismatches": {}
       }
     },
@@ -136003,7 +136003,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2329d98f718685173ddabdc03601bde553ec6992d9a3ea12b61229a9e2f94c0d.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2329d98f718685173ddabdc03601bde553ec6992d9a3ea12b61229a9e2f94c0d.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:53.855801+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:54.297524+00:00",
         "mismatches": {}
       }
     },
@@ -136930,7 +136930,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a71c17124001d93036d7a14f71996b095d2d2018ecccc63385243c8dc077179f.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a71c17124001d93036d7a14f71996b095d2d2018ecccc63385243c8dc077179f.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:54.847500+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:55.299249+00:00",
         "mismatches": {}
       }
     },
@@ -137632,7 +137632,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9fe96d8db440a60fc0b10e2953000f139d83ac0bd4a984cbc2fedd9b8c190f25.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/9fe96d8db440a60fc0b10e2953000f139d83ac0bd4a984cbc2fedd9b8c190f25.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:55.708536+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:56.294534+00:00",
         "mismatches": {}
       }
     },
@@ -139086,7 +139086,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/48887e8e0f682dd38c489190245dddc48511799138cc03f1dc10c9aa795e9ea0.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/48887e8e0f682dd38c489190245dddc48511799138cc03f1dc10c9aa795e9ea0.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:56.844514+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:57.296211+00:00",
         "mismatches": {}
       }
     },
@@ -139642,7 +139642,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/802fd824860d783e472520302fe91b5708878e67bdb1a46a4536601de9982aae.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/802fd824860d783e472520302fe91b5708878e67bdb1a46a4536601de9982aae.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:57.714422+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:58.289823+00:00",
         "mismatches": {}
       }
     },
@@ -150068,7 +150068,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/45d89a0990376fa554e6e03efa3b747bfac28d3737837cc91b6e2399467fa239.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/45d89a0990376fa554e6e03efa3b747bfac28d3737837cc91b6e2399467fa239.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:58.871666+00:00",
+        "reconciled_at_utc": "2026-12-18T08:55:59.304549+00:00",
         "mismatches": {}
       }
     },
@@ -151520,7 +151520,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/81639c9bdaecdcc9919baf6eb1c249aca4c614afca41298a2b9900925ec7badf.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/81639c9bdaecdcc9919baf6eb1c249aca4c614afca41298a2b9900925ec7badf.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:00:59.916204+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:00.288963+00:00",
         "mismatches": {}
       }
     },
@@ -152747,7 +152747,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e2ce3ebab5420c2cb4f6235026cd968dc28d717677032ee5a834ecde32ab2112.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/e2ce3ebab5420c2cb4f6235026cd968dc28d717677032ee5a834ecde32ab2112.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:00.861522+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:01.300096+00:00",
         "mismatches": {}
       }
     },
@@ -157576,7 +157576,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2327fe0528b685b636113d133ff3d360279a24be17ef3c8614de71d72f8d80d2.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/2327fe0528b685b636113d133ff3d360279a24be17ef3c8614de71d72f8d80d2.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:01.878818+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:02.460115+00:00",
         "mismatches": {}
       }
     },
@@ -166041,7 +166041,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/859f794738b61325819802078f1be091b4ae1f27da7173a571ea527ce90663e6.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/859f794738b61325819802078f1be091b4ae1f27da7173a571ea527ce90663e6.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:02.874057+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:03.288268+00:00",
         "mismatches": {}
       }
     },
@@ -167254,7 +167254,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/10526b99cf570b7544fdeebfee48e6e80379b2a333a1169cc73b0ba1bcd0b045.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/10526b99cf570b7544fdeebfee48e6e80379b2a333a1169cc73b0ba1bcd0b045.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:03.887734+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:04.289333+00:00",
         "mismatches": {}
       }
     },
@@ -168031,7 +168031,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/76a0a93c3b29b2617371646f5a59cd36080581f93560792279b362185b863563.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/76a0a93c3b29b2617371646f5a59cd36080581f93560792279b362185b863563.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:04.707094+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:05.296698+00:00",
         "mismatches": {}
       }
     },
@@ -168283,7 +168283,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/783f8046c1910e2cf320e72c7d9ea081f1817d133df51d265e7975739e4b100b.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/783f8046c1910e2cf320e72c7d9ea081f1817d133df51d265e7975739e4b100b.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:05.873969+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:06.300629+00:00",
         "mismatches": {}
       }
     },
@@ -168936,17 +168936,119 @@
       },
       "facts_verified": true,
       "corp_code": "01335851",
-      "receipt_no": "20261113000476",
-      "filing_date": "2026-11-13",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000476",
-      "report_name": "분기보고서 (2026.09)",
-      "correction_status": "ORIGINAL",
-      "correction_check": "OPENDART_API: last_reprt_at=Y; explicit rcept_dt; exact stock/name/type/period; bulk amendment incorporation unverified",
+      "receipt_no": "20261218000201",
+      "filing_date": "2026-12-18",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000201",
+      "report_name": "[기재정정]분기보고서 (2026.09)",
+      "correction_status": "LATEST_CORRECTION",
+      "correction_check": "OPENDART_API: latest final receipt; exact corporation/period/scope/currency and all five unchanged bulk amounts match fnlttSinglAcntAll",
       "search_sha256": "",
       "profile_sha256": "",
       "reconciliation_error": "",
-      "values_reconciled": false,
-      "correction_reconciliation": null
+      "values_reconciled": true,
+      "correction_reconciliation": {
+        "receipt_no": "20261218000201",
+        "corp_code": "01335851",
+        "report_period": "2026-09-30",
+        "scope": "OFS",
+        "currency": "KRW",
+        "bsns_year": "2026",
+        "reprt_code": "11014",
+        "amounts": {
+          "assets": 55070397908,
+          "liabilities": 5345880099,
+          "equity": 49724517809,
+          "current_assets": 16957863630,
+          "current_liabilities": 3612854813
+        },
+        "bulk_amounts": {
+          "assets": 55070397908,
+          "liabilities": 5345880099,
+          "equity": 49724517809,
+          "current_assets": 16957863630,
+          "current_liabilities": 3612854813
+        },
+        "account_candidates": {
+          "assets": [
+            55070397908
+          ],
+          "liabilities": [
+            5345880099
+          ],
+          "equity": [
+            49724517809
+          ],
+          "current_assets": [
+            16957863630
+          ],
+          "current_liabilities": [
+            3612854813
+          ]
+        },
+        "account_evidence": {
+          "assets": [
+            {
+              "account_id": "ifrs-full_Assets",
+              "account_name": "자산총계",
+              "raw_amount": "55070397908",
+              "amount": 55070397908
+            }
+          ],
+          "liabilities": [
+            {
+              "account_id": "ifrs-full_Liabilities",
+              "account_name": "부채총계",
+              "raw_amount": "5345880099",
+              "amount": 5345880099
+            }
+          ],
+          "equity": [
+            {
+              "account_id": "ifrs-full_Equity",
+              "account_name": "자본총계",
+              "raw_amount": "49724517809",
+              "amount": 49724517809
+            }
+          ],
+          "current_assets": [
+            {
+              "account_id": "ifrs-full_CurrentAssets",
+              "account_name": "유동 자산",
+              "raw_amount": "16957863630",
+              "amount": 16957863630
+            }
+          ],
+          "current_liabilities": [
+            {
+              "account_id": "ifrs-full_CurrentLiabilities",
+              "account_name": "유동 부채",
+              "raw_amount": "3612854813",
+              "amount": 3612854813
+            }
+          ]
+        },
+        "observed_receipt_nos": [
+          "20261218000201"
+        ],
+        "observed_corp_codes": [
+          "01335851"
+        ],
+        "observed_currencies": [
+          "KRW"
+        ],
+        "source_api_url": "https://opendart.fss.or.kr/api/fnlttSinglAcntAll.json",
+        "source_api_sha256": "29f5825f551fb42d37094a63aa36df9e03a6d97b7d4b7edf15b782c73dab7539",
+        "source_api_params": {
+          "corp_code": "01335851",
+          "bsns_year": "2026",
+          "reprt_code": "11014",
+          "fs_div": "OFS"
+        },
+        "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/f46c9b5ebc5388510adddee94e06acb59da8ebcba16af78b9731eee33211806f.response.json",
+        "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/f46c9b5ebc5388510adddee94e06acb59da8ebcba16af78b9731eee33211806f.metadata.json",
+        "reconciled_at_utc": "2026-12-18T08:56:07.289615+00:00",
+        "mismatches": {}
+      }
     },
     "326030": {
       "issuer_code": "326030",
@@ -174850,7 +174952,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eb9121ad04b17fa619d33c41cec27e98f73981a9d8b7f019316ed074c15fed4e.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/eb9121ad04b17fa619d33c41cec27e98f73981a9d8b7f019316ed074c15fed4e.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:06.867576+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:08.435254+00:00",
         "mismatches": {}
       }
     },
@@ -176534,7 +176636,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7f7d881fd3b80ffb6df41e46700ab6102e6515e8347e676cbd5118bd02ce2ddb.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/7f7d881fd3b80ffb6df41e46700ab6102e6515e8347e676cbd5118bd02ce2ddb.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:07.897780+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:09.298143+00:00",
         "mismatches": {}
       }
     },
@@ -182571,7 +182673,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/acb46eb37274f98766090e0c02761a17a699775eb076fd018a09cf8e9d11a8ff.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/acb46eb37274f98766090e0c02761a17a699775eb076fd018a09cf8e9d11a8ff.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:08.911101+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:10.307071+00:00",
         "mismatches": {}
       }
     },
@@ -183048,7 +183150,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/31673a92209cb048c403fb07ed4887306ad628c1bf89eaf8f5b854e5f238e32a.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/31673a92209cb048c403fb07ed4887306ad628c1bf89eaf8f5b854e5f238e32a.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:09.717179+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:11.297276+00:00",
         "mismatches": {}
       }
     },
@@ -183284,7 +183386,7 @@
       "status": "HOLD",
       "reason": "MIXED_PERIOD",
       "scope": "CFS",
-      "basis": "2025_4Q_BS_20261216071751.zip:CFS:2025-12-31:KRW",
+      "basis": "2025_4Q_BS_20261218034945.zip:CFS:2025-12-31:KRW",
       "assets": null,
       "liabilities": null,
       "equity": null,
@@ -183297,9 +183399,9 @@
       "unit": "KRW",
       "report_period": "2025-12-31",
       "report_kind": "사업보고서",
-      "source_file": "2025_4Q_BS_20261216071751.zip",
-      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt",
-      "source_zip_sha256": "e4f302fc82c885c46a09f01b1941d86705a7ed854ade5ac2b6c25cbc6c427afa",
+      "source_file": "2025_4Q_BS_20261218034945.zip",
+      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt",
+      "source_zip_sha256": "7311e6a0d60adbe4df5beac7f01c993b46d14f26edf4c37e5d342aef49f8eaaf",
       "validation_issues": [
         "MIXED_PERIOD",
         "CONFLICTING_ACCOUNT_ASSETS",
@@ -183314,35 +183416,35 @@
           "account_name": "자산총계",
           "column": "당기",
           "raw": "5,098,456,514,982",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "liabilities": {
           "account_code": "ifrs-full_Liabilities",
           "account_name": "부채총계",
           "column": "당기",
           "raw": "3,136,125,732,336",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "equity": {
           "account_code": "ifrs-full_Equity",
           "account_name": "자본총계",
           "column": "당기",
           "raw": "1,962,330,782,646",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "current_assets": {
           "account_code": "ifrs-full_CurrentAssets",
           "account_name": "유동자산",
           "column": "당기",
           "raw": "175,036,234,522",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         },
         "current_liabilities": {
           "account_code": "ifrs-full_CurrentLiabilities",
           "account_name": "유동부채",
           "column": "당기",
           "raw": "585,547,833,446",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_┐¼░ß_20261218.txt"
         }
       },
       "facts_verified": false,
@@ -185121,7 +185223,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b739e7a14bb38a15d7b7e09d279427d19f005b63db17193ff3ce4763537603f8.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/b739e7a14bb38a15d7b7e09d279427d19f005b63db17193ff3ce4763537603f8.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:10.711863+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:12.303122+00:00",
         "mismatches": {}
       }
     },
@@ -186301,7 +186403,7 @@
       "status": "HOLD",
       "reason": "MIXED_PERIOD",
       "scope": "OFS",
-      "basis": "2025_4Q_BS_20261216071751.zip:OFS:2025-11-30:KRW",
+      "basis": "2025_4Q_BS_20261218034945.zip:OFS:2025-11-30:KRW",
       "assets": null,
       "liabilities": null,
       "equity": null,
@@ -186314,9 +186416,9 @@
       "unit": "KRW",
       "report_period": "2025-11-30",
       "report_kind": "사업보고서",
-      "source_file": "2025_4Q_BS_20261216071751.zip",
-      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt",
-      "source_zip_sha256": "e4f302fc82c885c46a09f01b1941d86705a7ed854ade5ac2b6c25cbc6c427afa",
+      "source_file": "2025_4Q_BS_20261218034945.zip",
+      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt",
+      "source_zip_sha256": "7311e6a0d60adbe4df5beac7f01c993b46d14f26edf4c37e5d342aef49f8eaaf",
       "validation_issues": [
         "MIXED_PERIOD",
         "CONFLICTING_ACCOUNT_ASSETS",
@@ -186332,35 +186434,35 @@
           "account_name": "자산총계",
           "column": "당기",
           "raw": "507,072,501,568",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "liabilities": {
           "account_code": "ifrs-full_Liabilities",
           "account_name": "부채총계",
           "column": "당기",
           "raw": "309,629,870,790",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "equity": {
           "account_code": "ifrs-full_Equity",
           "account_name": "자본총계",
           "column": "당기",
           "raw": "197,442,630,778",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "current_assets": {
           "account_code": "ifrs-full_CurrentAssets",
           "account_name": "유동자산",
           "column": "당기",
           "raw": "5,051,703,666",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "current_liabilities": {
           "account_code": "ifrs-full_CurrentLiabilities",
           "account_name": "유동부채",
           "column": "당기",
           "raw": "13,978,212,643",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         }
       },
       "facts_verified": false,
@@ -187900,7 +188002,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ab0ffd665e9f6ad18c2ec45e726b5ece5abf499a94ec0eac402411cb89186b05.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/ab0ffd665e9f6ad18c2ec45e726b5ece5abf499a94ec0eac402411cb89186b05.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:11.706418+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:13.297885+00:00",
         "mismatches": {}
       }
     },
@@ -190604,7 +190706,7 @@
       "status": "HOLD",
       "reason": "MIXED_PERIOD",
       "scope": "OFS",
-      "basis": "2025_4Q_BS_20261216071751.zip:OFS:2025-10-31:KRW",
+      "basis": "2025_4Q_BS_20261218034945.zip:OFS:2025-10-31:KRW",
       "assets": null,
       "liabilities": null,
       "equity": null,
@@ -190617,9 +190719,9 @@
       "unit": "KRW",
       "report_period": "2025-10-31",
       "report_kind": "사업보고서",
-      "source_file": "2025_4Q_BS_20261216071751.zip",
-      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt",
-      "source_zip_sha256": "e4f302fc82c885c46a09f01b1941d86705a7ed854ade5ac2b6c25cbc6c427afa",
+      "source_file": "2025_4Q_BS_20261218034945.zip",
+      "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt",
+      "source_zip_sha256": "7311e6a0d60adbe4df5beac7f01c993b46d14f26edf4c37e5d342aef49f8eaaf",
       "validation_issues": [
         "MIXED_PERIOD",
         "CONFLICTING_ACCOUNT_ASSETS",
@@ -190634,35 +190736,35 @@
           "account_name": "자산총계",
           "column": "당기",
           "raw": "874,044,586,437",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "liabilities": {
           "account_code": "ifrs-full_Liabilities",
           "account_name": "부채총계",
           "column": "당기",
           "raw": "461,148,418,304",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "equity": {
           "account_code": "ifrs-full_Equity",
           "account_name": "자본총계",
           "column": "당기",
           "raw": "412,896,168,133",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "current_assets": {
           "account_code": "ifrs-full_CurrentAssets",
           "account_name": "유동자산",
           "column": "당기",
           "raw": "35,978,526,431",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         },
         "current_liabilities": {
           "account_code": "ifrs-full_CurrentLiabilities",
           "account_name": "유동부채",
           "column": "당기",
           "raw": "4,918,059,442",
-          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261216.txt"
+          "source_member": "2025_╗τ╛≈║╕░φ╝¡_01_└τ╣½╗≤┼┬╟Ñ_20261218.txt"
         }
       },
       "facts_verified": false,
@@ -192959,7 +193061,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/590a8a7ad2ae271fc35e1ade0877efdb92b16f26f4cf15d8368568a9844a0398.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/590a8a7ad2ae271fc35e1ade0877efdb92b16f26f4cf15d8368568a9844a0398.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:12.709547+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:14.297546+00:00",
         "mismatches": {}
       }
     },
@@ -193136,7 +193238,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/61b3e89f117c6f13efef609d6f3fe1616d0d61ca8804ab402fcadbbec9b85026.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/61b3e89f117c6f13efef609d6f3fe1616d0d61ca8804ab402fcadbbec9b85026.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:13.866993+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:15.295264+00:00",
         "mismatches": {}
       }
     },
@@ -194966,7 +195068,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3ef300a2ff8733ef4e319707bc743fa18bd47fc289267c4ee1a8f0c059501435.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/3ef300a2ff8733ef4e319707bc743fa18bd47fc289267c4ee1a8f0c059501435.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:14.725363+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:16.293731+00:00",
         "mismatches": {}
       }
     },
@@ -198748,7 +198850,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/13d96f7ae34d83f87bc7cca21a94ff1b4bf5ef869c382504ef7dba1f7cf428b5.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/13d96f7ae34d83f87bc7cca21a94ff1b4bf5ef869c382504ef7dba1f7cf428b5.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:15.703305+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:17.521004+00:00",
         "mismatches": {}
       }
     },
@@ -202136,7 +202238,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f50b8d06d245a07c360813d51e12ccf82e4e3ccfa36fe625ef14166722615b7.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/5f50b8d06d245a07c360813d51e12ccf82e4e3ccfa36fe625ef14166722615b7.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:16.842656+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:18.309506+00:00",
         "mismatches": {}
       }
     },
@@ -203513,7 +203615,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a322d00db138b83eeb1d1f21f5a3bf5f26af0eab0702b50384bb13141f2b0384.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/a322d00db138b83eeb1d1f21f5a3bf5f26af0eab0702b50384bb13141f2b0384.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:17.850526+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:19.299531+00:00",
         "mismatches": {}
       }
     },
@@ -204440,7 +204542,7 @@
         },
         "source_api_raw_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/050b3d890128c22172f2cdb11fa616637f124a19b85f68375838edb24560452b.response.json",
         "source_api_metadata_path": "/home/runner/work/_temp/kr4-financial-raw/dart/corrections/050b3d890128c22172f2cdb11fa616637f124a19b85f68375838edb24560452b.metadata.json",
-        "reconciled_at_utc": "2026-12-17T14:01:18.854043+00:00",
+        "reconciled_at_utc": "2026-12-18T08:56:20.310806+00:00",
         "mismatches": {}
       }
     },
