@@ -71,7 +71,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 20.692547,
         "current_ratio_pct": 674.150231,
         "identity_gap_pct": 0.0
@@ -141,7 +141,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 24.320646,
         "current_ratio_pct": 136.929087,
         "identity_gap_pct": 0.0
@@ -211,7 +211,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 112.936714,
         "current_ratio_pct": 177.538734,
         "identity_gap_pct": 0.0
@@ -281,7 +281,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 44.77592,
         "current_ratio_pct": 213.928526,
         "identity_gap_pct": 0.0
@@ -351,7 +351,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:OFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:OFS:2026-09-30:KRW",
         "debt_to_equity_pct": 20.390777,
         "current_ratio_pct": 124.881238,
         "identity_gap_pct": 0.0
@@ -421,7 +421,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 72.791535,
         "current_ratio_pct": 112.199114,
         "identity_gap_pct": 0.0
@@ -491,7 +491,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 39.491101,
         "current_ratio_pct": 261.924607,
         "identity_gap_pct": 0.0
@@ -561,7 +561,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 118.253836,
         "current_ratio_pct": 172.734123,
         "identity_gap_pct": 0.0
@@ -631,7 +631,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:OFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:OFS:2026-09-30:KRW",
         "debt_to_equity_pct": 31.690952,
         "current_ratio_pct": 379.056734,
         "identity_gap_pct": 0.0
@@ -701,7 +701,7 @@
       "financial_safety": {
         "status": "PASS",
         "reason": "PASS",
-        "basis": "2026_3Q_BS_20261222032722.zip:CFS:2026-09-30:KRW",
+        "basis": "2026_3Q_BS_20261229043858.zip:CFS:2026-09-30:KRW",
         "debt_to_equity_pct": 26.425128,
         "current_ratio_pct": 373.660998,
         "identity_gap_pct": 0.0
