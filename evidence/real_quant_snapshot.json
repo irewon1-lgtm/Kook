@@ -1,6 +1,6 @@
 {
   "scope": "KR4 four-metric automatic snapshot for KOSPI+KOSDAQ 2,649 issue codes",
-  "snapshot_date_kst": "2026-12-31",
+  "snapshot_date_kst": "2027-01-01",
   "price_cutoff_date_kst": "2026-12-30",
   "universe_count": 2649,
   "sources": {
@@ -12,9 +12,9 @@
     "naver_integration_pattern": "https://m.stock.naver.com/api/stock/{code}/integration",
     "naver_price_pattern": "https://m.stock.naver.com/api/stock/{code}/price?pageSize=60&page={page}"
   },
-  "dart_bulk_file": "2026_2Q_PL_20261229041847.zip",
-  "dart_bulk_zip_sha256": "40b0edb758a7f04db08bd1f292512eca9cb0c46488c6b055b7b83f2a8da2cc4c",
-  "generated_kotlin_sha256": "24eae11472e9b0f14d06d0cc2384ce6095a9b5733d834af9957dae6c3b481c54",
+  "dart_bulk_file": "2026_2Q_PL_20270101033003.zip",
+  "dart_bulk_zip_sha256": "dcbffd7e98ef084d36c0c0925875ffff51518b8e9b7fd308bd9a50a33d1480ac",
+  "generated_kotlin_sha256": "d16f47a443a6e32fd83a9ab1443379a9a374c8393a0d8552e8a5d0785afa581b",
   "coverage": {
     "m01_available": 2560,
     "m02_available": 2410,
@@ -47,8 +47,8 @@
     }
   },
   "rules": {
-    "M01": "latest OpenDART PL period; 3-month YoY preferred, YTD/annual comparable fallback; CFS preferred to OFS; deterministic name/preferred-share alias recovery; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's revenue YoY; final rankability guard -100%..5000% with fail-close before full rerank; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's revenue YoY; final rankability guard -100%..5000% with fail-close before full rerank",
-    "M02": "same latest OpenDART PL period; operating income/revenue on a matched period column; financial/insurance sectors excluded; deterministic name/preferred-share alias recovery; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's operating margin (financial-sector exclusion unchanged); final rankability guard -5000%..200% with fail-close before full rerank; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's operating margin (financial-sector exclusion unchanged); final rankability guard -5000%..200% with fail-close before full rerank",
+    "M01": "latest OpenDART PL period; 3-month YoY preferred, YTD/annual comparable fallback; CFS preferred to OFS; deterministic name/preferred-share alias recovery; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's revenue YoY; final rankability guard -100%..5000% with fail-close before full rerank",
+    "M02": "same latest OpenDART PL period; operating income/revenue on a matched period column; financial/insurance sectors excluded; deterministic name/preferred-share alias recovery; if the latest DART period is unavailable, use exactly the immediately preceding validated quarter's operating margin (financial-sector exclusion unchanged); final rankability guard -5000%..200% with fail-close before full rerank",
     "M03": "positive reported trailing PER preferred; otherwise completed-session close / actual non-consensus EPS; missing integration EPS may fall back to latest non-consensus annual EPS; negative EPS yields negative PER with 0 valuation percentile; zero EPS remains unavailable",
     "M04": "close-to-close return from last session on/before six-month target to price cutoff; at least 150 calendar days required",
     "percentiles": "available-universe percentile; higher is better except PER where lower is better",
@@ -3832,7 +3832,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 58.173287,
-      "rank": 624
+      "rank": 623
     },
     "002150": {
       "name": "도화엔지니어링",
@@ -3896,7 +3896,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 45.261086,
-      "rank": 1195
+      "rank": 1194
     },
     "002200": {
       "name": "한국수출포장공업",
@@ -7704,7 +7704,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 36.285772,
-      "rank": 1580
+      "rank": 1579
     },
     "004870": {
       "name": "티웨이홀딩스",
@@ -8824,7 +8824,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.495053,
-      "rank": 455
+      "rank": 456
     },
     "005800": {
       "name": "신영와코루",
@@ -9697,7 +9697,7 @@
       "listing_date": "1974-05-28",
       "m01": {
         "raw": 0.473395,
-        "percentile": 30.988667,
+        "percentile": 30.94959,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -10296,7 +10296,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA1_EVT20261001:REVERSE_SPLIT:5.000000"
       },
       "composite": 17.181182,
-      "rank": 2210
+      "rank": 2209
     },
     "007120": {
       "name": "미래아이앤지",
@@ -13658,7 +13658,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 55.194312,
-      "rank": 764
+      "rank": 763
     },
     "010780": {
       "name": "아이에스동서",
@@ -14211,7 +14211,7 @@
       "listing_date": "1989-12-14",
       "m01": {
         "raw": 0.301806,
-        "percentile": 30.636968,
+        "percentile": 30.59789,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -14233,8 +14233,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 36.990139,
-      "rank": 1554
+      "composite": 36.980369,
+      "rank": 1555
     },
     "011370": {
       "name": "서한",
@@ -16003,7 +16003,7 @@
       "listing_date": "1995-01-03",
       "m01": {
         "raw": 0.648598,
-        "percentile": 31.144979,
+        "percentile": 31.105901,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -16025,7 +16025,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 29.822832,
+      "composite": 29.813063,
       "rank": 1845
     },
     "014130": {
@@ -17082,7 +17082,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.594948,
-      "rank": 447
+      "rank": 448
     },
     "016100": {
       "name": "리더스코스메틱",
@@ -17914,7 +17914,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.611097,
-      "rank": 446
+      "rank": 447
     },
     "017550": {
       "name": "수산세보틱스",
@@ -17987,7 +17987,7 @@
       "listing_date": "1989-11-07",
       "m01": {
         "raw": 0.467806,
-        "percentile": 30.94959,
+        "percentile": 30.910512,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -18009,7 +18009,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 48.119799,
+      "composite": 48.110029,
       "rank": 1068
     },
     "017800": {
@@ -18074,7 +18074,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 34.341284,
-      "rank": 1660
+      "rank": 1659
     },
     "017860": {
       "name": "DS단석",
@@ -18394,7 +18394,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.404393,
-      "rank": 458
+      "rank": 459
     },
     "018310": {
       "name": "삼목에스폼",
@@ -18627,7 +18627,7 @@
       "listing_date": "1996-07-31",
       "m01": {
         "raw": 0.59662,
-        "percentile": 31.066823,
+        "percentile": 31.027745,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -18649,7 +18649,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 35.74481,
+      "composite": 35.735041,
       "rank": 1600
     },
     "019010": {
@@ -18682,7 +18682,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.653464,
-      "rank": 445
+      "rank": 446
     },
     "019170": {
       "name": "신풍제약",
@@ -21701,7 +21701,7 @@
       "listing_date": "2014-05-19",
       "m01": {
         "raw": 0.458897,
-        "percentile": 30.910512,
+        "percentile": 30.871434,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -22268,7 +22268,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 67.88647,
-      "rank": 248
+      "rank": 247
     },
     "030200": {
       "name": "케이티",
@@ -22492,7 +22492,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.432431,
-      "rank": 457
+      "rank": 458
     },
     "030960": {
       "name": "양지사",
@@ -22661,7 +22661,7 @@
       "listing_date": "1997-02-12",
       "m01": {
         "raw": 0.881371,
-        "percentile": 31.770223,
+        "percentile": 31.731145,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -22683,7 +22683,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 59.065625,
+      "composite": 59.055856,
       "rank": 586
     },
     "031820": {
@@ -22693,7 +22693,7 @@
       "listing_date": "1997-02-12",
       "m01": {
         "raw": 0.735826,
-        "percentile": 31.340367,
+        "percentile": 31.30129,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -22715,8 +22715,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 65.309714,
-      "rank": 349
+      "composite": 65.299944,
+      "rank": 350
     },
     "031860": {
       "name": "디에이치엑스컴퍼니",
@@ -23717,7 +23717,7 @@
       "listing_date": "1999-08-11",
       "m01": {
         "raw": 0.87889,
-        "percentile": 31.731145,
+        "percentile": 31.692067,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -23739,8 +23739,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 63.618754,
-      "rank": 413
+      "composite": 63.608985,
+      "rank": 414
     },
     "033270": {
       "name": "유나이티드",
@@ -24261,7 +24261,7 @@
       "listing_date": "2004-07-23",
       "m01": {
         "raw": 0.449386,
-        "percentile": 30.871434,
+        "percentile": 30.832356,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -24283,8 +24283,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 17.181585,
-      "rank": 2209
+      "composite": 17.171816,
+      "rank": 2210
     },
     "034230": {
       "name": "파라다이스",
@@ -24517,7 +24517,7 @@
       "listing_date": "2002-02-07",
       "m01": {
         "raw": 0.757023,
-        "percentile": 31.418523,
+        "percentile": 31.379445,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -24539,8 +24539,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 55.195644,
-      "rank": 763
+      "composite": 55.185875,
+      "rank": 764
     },
     "035000": {
       "name": "HS애드",
@@ -27051,7 +27051,7 @@
       },
       "m02": {
         "raw": 73.453697,
-        "percentile": 99.709423,
+        "percentile": 99.667912,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -27067,8 +27067,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 67.888692,
-      "rank": 247
+      "composite": 67.878314,
+      "rank": 248
     },
     "039240": {
       "name": "경남스틸",
@@ -27589,7 +27589,7 @@
       "listing_date": "2001-09-04",
       "m01": {
         "raw": 0.530777,
-        "percentile": 31.027745,
+        "percentile": 30.988667,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -27611,8 +27611,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 36.291387,
-      "rank": 1579
+      "composite": 36.281618,
+      "rank": 1580
     },
     "040350": {
       "name": "크레오에스지",
@@ -27708,7 +27708,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.526133,
-      "rank": 451
+      "rank": 452
     },
     "040910": {
       "name": "아이씨디",
@@ -29477,7 +29477,7 @@
       "listing_date": "2000-12-05",
       "m01": {
         "raw": 0.859473,
-        "percentile": 31.692067,
+        "percentile": 31.652989,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -29499,7 +29499,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 19.582433,
+      "composite": 19.572663,
       "rank": 2156
     },
     "045660": {
@@ -31621,7 +31621,7 @@
       "listing_date": "2005-01-21",
       "m01": {
         "raw": 0.765102,
-        "percentile": 31.457601,
+        "percentile": 31.418523,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -31643,8 +31643,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 33.957744,
-      "rank": 1675
+      "composite": 33.947974,
+      "rank": 1677
     },
     "052260": {
       "name": "현대바이오랜드",
@@ -32700,7 +32700,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 33.951405,
-      "rank": 1676
+      "rank": 1675
     },
     "053980": {
       "name": "오상자이엘",
@@ -34652,7 +34652,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.685746,
-      "rank": 444
+      "rank": 445
     },
     "060720": {
       "name": "KH바텍",
@@ -35525,7 +35525,7 @@
       "listing_date": "2007-05-29",
       "m01": {
         "raw": 0.39036,
-        "percentile": 30.793279,
+        "percentile": 30.754201,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -35547,7 +35547,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 43.755768,
+      "composite": 43.745998,
       "rank": 1271
     },
     "064850": {
@@ -35580,7 +35580,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 64.769509,
-      "rank": 373
+      "rank": 372
     },
     "064960": {
       "name": "SNT모티브",
@@ -35589,7 +35589,7 @@
       "listing_date": "2002-03-11",
       "m01": {
         "raw": 0.188519,
-        "percentile": 30.558812,
+        "percentile": 30.519734,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -35611,7 +35611,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 55.604686,
+      "composite": 55.594916,
       "rank": 740
     },
     "065060": {
@@ -37029,7 +37029,7 @@
       "listing_date": "2014-12-24",
       "m01": {
         "raw": 0.741986,
-        "percentile": 31.379445,
+        "percentile": 31.340367,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -37051,7 +37051,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA1_EVT20260828:REVERSE_SPLIT:10.000000"
       },
-      "composite": 38.947839,
+      "composite": 38.938069,
       "rank": 1474
     },
     "067570": {
@@ -41417,7 +41417,7 @@
       "listing_date": "2006-12-19",
       "m01": {
         "raw": 0.696855,
-        "percentile": 31.184056,
+        "percentile": 31.144979,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -41439,7 +41439,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 47.203674,
+      "composite": 47.193905,
       "rank": 1108
     },
     "084180": {
@@ -42569,7 +42569,7 @@
       "listing_date": "2018-06-27",
       "m01": {
         "raw": 1.019456,
-        "percentile": 31.848378,
+        "percentile": 31.809301,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -42591,7 +42591,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 50.254895,
+      "composite": 50.245126,
       "rank": 971
     },
     "088280": {
@@ -43808,7 +43808,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 63.609953,
-      "rank": 414
+      "rank": 413
     },
     "091590": {
       "name": "남화토건",
@@ -44585,7 +44585,7 @@
       "listing_date": "2007-06-01",
       "m01": {
         "raw": 0.841473,
-        "percentile": 31.613912,
+        "percentile": 31.574834,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -44607,8 +44607,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 64.773875,
-      "rank": 372
+      "composite": 64.764106,
+      "rank": 373
     },
     "093520": {
       "name": "매커스",
@@ -45961,7 +45961,7 @@
       "listing_date": "2009-04-17",
       "m01": {
         "raw": 0.38238,
-        "percentile": 30.754201,
+        "percentile": 30.715123,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -45983,8 +45983,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 34.345231,
-      "rank": 1659
+      "composite": 34.335461,
+      "rank": 1660
     },
     "099190": {
       "name": "아이센스",
@@ -48226,7 +48226,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.53702,
-      "rank": 450
+      "rank": 451
     },
     "108670": {
       "name": "LX하우시스",
@@ -48587,7 +48587,7 @@
       "listing_date": "2018-10-01",
       "m01": {
         "raw": 0.844091,
-        "percentile": 31.652989,
+        "percentile": 31.613912,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -48609,7 +48609,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 38.649962,
+      "composite": 38.640193,
       "rank": 1491
     },
     "110990": {
@@ -49835,7 +49835,7 @@
       "listing_date": "2011-05-20",
       "m01": {
         "raw": 0.823751,
-        "percentile": 31.574834,
+        "percentile": 31.535756,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -49857,7 +49857,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 56.99711,
+      "composite": 56.987341,
       "rank": 673
     },
     "121600": {
@@ -50379,7 +50379,7 @@
       "listing_date": "2011-11-25",
       "m01": {
         "raw": 0.81941,
-        "percentile": 31.535756,
+        "percentile": 31.496678,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -50401,7 +50401,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 35.084026,
+      "composite": 35.074257,
       "rank": 1625
     },
     "123690": {
@@ -50699,7 +50699,7 @@
       "listing_date": "2019-03-29",
       "m01": {
         "raw": 0.392465,
-        "percentile": 30.832356,
+        "percentile": 30.793279,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -50721,7 +50721,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 45.916122,
+      "composite": 45.906352,
       "rank": 1173
     },
     "125490": {
@@ -51851,7 +51851,7 @@
       "listing_date": "2011-04-27",
       "m01": {
         "raw": 0.632011,
-        "percentile": 31.105901,
+        "percentile": 31.066823,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -51873,7 +51873,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 41.128408,
+      "composite": 41.118638,
       "rank": 1363
     },
     "134380": {
@@ -52939,7 +52939,7 @@
       "listing_date": "2016-07-07",
       "m01": {
         "raw": 0.369479,
-        "percentile": 30.715123,
+        "percentile": 30.676045,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -52961,7 +52961,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA1_EVT20260831:REVERSE_SPLIT:2.000000"
       },
-      "composite": 9.831579,
+      "composite": 9.82181,
       "rank": 2315
     },
     "143160": {
@@ -53954,7 +53954,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.468861,
-      "rank": 456
+      "rank": 457
     },
     "155660": {
       "name": "DSR",
@@ -56139,7 +56139,7 @@
       "listing_date": "2015-02-11",
       "m01": {
         "raw": 1.03689,
-        "percentile": 31.887456,
+        "percentile": 31.848378,
         "reason": null,
         "basis": "2026Q1_HISTORY_1Q_FALLBACK_CFS_DIRECT_3M"
       },
@@ -56161,8 +56161,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 58.177278,
-      "rank": 623
+      "composite": 58.167508,
+      "rank": 624
     },
     "189860": {
       "name": "서전기전",
@@ -57506,7 +57506,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.515887,
-      "rank": 452
+      "rank": 453
     },
     "200710": {
       "name": "에이디테크놀로지",
@@ -57634,7 +57634,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.502159,
-      "rank": 454
+      "rank": 455
     },
     "203400": {
       "name": "에이비온",
@@ -58146,7 +58146,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.511287,
-      "rank": 453
+      "rank": 454
     },
     "207760": {
       "name": "미스터블루",
@@ -58434,7 +58434,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.580447,
-      "rank": 448
+      "rank": 449
     },
     "210120": {
       "name": "캔버스엔",
@@ -62340,7 +62340,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 33.948936,
-      "rank": 1677
+      "rank": 1676
     },
     "243070": {
       "name": "휴온스",
@@ -65901,7 +65901,7 @@
       "listing_date": "2026-08-21",
       "m01": {
         "raw": 0.70909,
-        "percentile": 31.262212,
+        "percentile": 31.223134,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -67590,7 +67590,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 62.56063,
-      "rank": 449
+      "rank": 450
     },
     "298060": {
       "name": "풍전약품",
@@ -68239,7 +68239,7 @@
       "listing_date": "2023-05-04",
       "m01": {
         "raw": 0.194595,
-        "percentile": 30.59789,
+        "percentile": 30.558812,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -68261,7 +68261,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 24.826814,
+      "composite": 24.817044,
       "rank": 2022
     },
     "304840": {
@@ -72650,7 +72650,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 65.300401,
-      "rank": 350
+      "rank": 349
     },
     "354200": {
       "name": "엔젠바이오",
@@ -72979,7 +72979,7 @@
       "listing_date": "2020-08-05",
       "m01": {
         "raw": 0.151944,
-        "percentile": 30.519734,
+        "percentile": 30.480657,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -73001,8 +73001,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 45.262827,
-      "rank": 1194
+      "composite": 45.253058,
+      "rank": 1195
     },
     "357430": {
       "name": "마스턴프리미어리츠",
@@ -74677,7 +74677,7 @@
       "listing_date": "2021-08-27",
       "m01": {
         "raw": 0.949933,
-        "percentile": 31.809301,
+        "percentile": 31.770223,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -74699,7 +74699,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 66.88636,
+      "composite": 66.876591,
       "rank": 285
     },
     "377220": {
@@ -74837,7 +74837,7 @@
       "listing_date": "2022-06-23",
       "m01": {
         "raw": 0.732539,
-        "percentile": 31.30129,
+        "percentile": 31.262212,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -74859,7 +74859,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 29.088656,
+      "composite": 29.078887,
       "rank": 1876
     },
     "377480": {
@@ -75694,7 +75694,7 @@
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
       "composite": 36.98165,
-      "rank": 1555
+      "rank": 1554
     },
     "388790": {
       "name": "라이콤",
@@ -76792,14 +76792,14 @@
       "sector": "부동산 임대 및 공급업",
       "listing_date": "2021-12-10",
       "m01": {
-        "raw": 0.151703,
-        "percentile": 30.480657,
+        "raw": 1.038782,
+        "percentile": 31.887456,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
       "m02": {
-        "raw": 72.971935,
-        "percentile": 99.667912,
+        "raw": 74.486016,
+        "percentile": 99.709423,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -76815,8 +76815,8 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 62.336521,
-      "rank": 459
+      "composite": 62.698598,
+      "rank": 444
     },
     "405000": {
       "name": "플라즈맵",
@@ -81785,7 +81785,7 @@
       "listing_date": "2024-11-12",
       "m01": {
         "raw": 0.703461,
-        "percentile": 31.223134,
+        "percentile": 31.184056,
         "reason": null,
         "basis": "2026HY_3M_CFS"
       },
@@ -81807,7 +81807,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 61.31202,
+      "composite": 61.302251,
       "rank": 507
     },
     "474170": {
@@ -82907,7 +82907,7 @@
       "listing_date": "2025-02-24",
       "m01": {
         "raw": 0.366666,
-        "percentile": 30.676045,
+        "percentile": 30.636968,
         "reason": null,
         "basis": "2026HY_3M_OFS"
       },
@@ -82929,7 +82929,7 @@
         "reason": null,
         "basis": "2026-06-30->2026-12-30_NAVER_LEGACY_ADJUSTED_CLOSE_CA0"
       },
-      "composite": 52.459022,
+      "composite": 52.449253,
       "rank": 894
     },
     "480370": {
@@ -84381,7 +84381,7 @@
       "listing_date": "2010-03-31",
       "m01": {
         "raw": 0.768064,
-        "percentile": 31.496678,
+        "percentile": 31.457601,
         "reason": null,
         "basis": "2026Q1_HISTORY_1Q_FALLBACK_CFS_DIRECT_3M"
       },
@@ -84995,10 +84995,48 @@
   "recent_dart_fallback": {
     "policy": "one-quarter-back validated OpenDART history only; no multi-quarter skip; final economic fail-close + full rerank",
     "source_period": "2026Q1",
-    "m01_recovered": 0,
-    "m02_recovered": 0,
-    "m01_codes": [],
-    "m02_codes": [],
+    "m01_recovered": 19,
+    "m02_recovered": 17,
+    "m01_codes": [
+      "001080",
+      "001570",
+      "003620",
+      "004960",
+      "021820",
+      "030960",
+      "032800",
+      "050860",
+      "082660",
+      "093240",
+      "097870",
+      "169330",
+      "189690",
+      "334970",
+      "344820",
+      "365330",
+      "900120",
+      "900290",
+      "950210"
+    ],
+    "m02_codes": [
+      "001080",
+      "001570",
+      "003620",
+      "004960",
+      "021820",
+      "030960",
+      "032800",
+      "050860",
+      "093240",
+      "097870",
+      "169330",
+      "189690",
+      "334970",
+      "344820",
+      "365330",
+      "489460",
+      "950210"
+    ],
     "economic_guard": {
       "m01_range": [
         -100.0,
@@ -85008,50 +85046,110 @@
         -5000.0,
         200.0
       ],
-      "m01_excluded_codes": [],
-      "m02_excluded_codes": []
+      "m01_excluded_codes": [
+        "068240",
+        "214610",
+        "288330",
+        "308080",
+        "493280"
+      ],
+      "m02_excluded_codes": [
+        "0082N0",
+        "068240",
+        "378800",
+        "389470"
+      ]
     },
     "coverage_before": {
-      "m01_available": 2560,
-      "m02_available": 2410,
+      "m01_available": 2480,
+      "m02_available": 2390,
       "m03_available": 2620,
       "m04_available": 2618,
-      "complete_count": 2382,
-      "ranked_count": 2382
+      "complete_count": 2368,
+      "ranked_count": 2368
     },
     "coverage_after": {
-      "m01_available": 2560,
-      "m02_available": 2410,
+      "m01_available": 2494,
+      "m02_available": 2403,
       "m03_available": 2620,
       "m04_available": 2618,
-      "complete_count": 2382,
-      "ranked_count": 2382
+      "complete_count": 2376,
+      "ranked_count": 2376
     }
   },
   "fiscal_calendar_recovery": {
     "policy": "non-December fiscal issuers only; latest completed Naver actual quarter; consensus rejected; existing numeric metrics preserved",
-    "m01_recovered": 0,
-    "m02_recovered": 0,
-    "m01_codes": [],
-    "m02_codes": [],
-    "details": {},
+    "m01_recovered": 6,
+    "m02_recovered": 2,
+    "m01_codes": [
+      "001720",
+      "0030R0",
+      "190650",
+      "289080",
+      "395400",
+      "448730"
+    ],
+    "m02_codes": [
+      "395400",
+      "448730"
+    ],
+    "details": {
+      "001720": {
+        "fiscal_month": 3,
+        "latest_actual_period": "202609",
+        "prior_year_period": "202509",
+        "m01": 172.955289
+      },
+      "0030R0": {
+        "fiscal_month": 8,
+        "latest_actual_period": "202608",
+        "prior_year_period": "202508",
+        "m01": -1.123596
+      },
+      "190650": {
+        "fiscal_month": 3,
+        "latest_actual_period": "202609",
+        "prior_year_period": "202509",
+        "m01": -1.30597
+      },
+      "289080": {
+        "fiscal_month": 3,
+        "latest_actual_period": "202609",
+        "prior_year_period": "202509",
+        "m01": 125.581395
+      },
+      "395400": {
+        "fiscal_month": 3,
+        "latest_actual_period": "202609",
+        "prior_year_period": "202509",
+        "m01": 15.343915,
+        "m02": 88.82
+      },
+      "448730": {
+        "fiscal_month": 1,
+        "latest_actual_period": "202607",
+        "prior_year_period": "202507",
+        "m01": 23.770492,
+        "m02": 65.4
+      }
+    },
     "coverage_before": {
-      "m01_available": 2560,
-      "m02_available": 2410,
+      "m01_available": 2494,
+      "m02_available": 2403,
       "m03_available": 2620,
       "m04_available": 2618,
-      "complete_count": 2382,
-      "ranked_count": 2382
+      "complete_count": 2376,
+      "ranked_count": 2376
     },
     "coverage_after": {
-      "m01_available": 2560,
-      "m02_available": 2410,
+      "m01_available": 2500,
+      "m02_available": 2405,
       "m03_available": 2620,
       "m04_available": 2618,
-      "complete_count": 2382,
-      "ranked_count": 2382
+      "complete_count": 2378,
+      "ranked_count": 2378
     },
-    "candidate_count": 0,
+    "candidate_count": 6,
     "source_errors": {}
   },
   "standard_actual_recovery": {
